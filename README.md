@@ -19,11 +19,6 @@
 </a>
 </div>
 
-<hr>
-
-<div align="center">
-<img src="https://landsat.c00l.site/svg?text=Gamma&embed_image=true&attribution=true" />
-</div>
 
 <hr>
 
